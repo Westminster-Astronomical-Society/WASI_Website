@@ -19,6 +19,6 @@ is [here](/observatory/Astro-Physics_Keypad_Manual-5010.pdf).
 We also have a solar scope in the observatory, a collection of eyepieces, and much more!
 
 To comply with our agreement with the County, and for insurance reasons, there are procedures
-which must be followed when using the observatory. These can be found [here](/observatory/BBNC-SOP.pdf).
+which must be followed when using the observatory. These can be found [here](https://westminsterastro.groups.io/g/main/files/SOPs,%20Checklists,%20Who%20do%20I%20go%20to%3F/BBNC%20Access%20for%20WASI%20Members%20-%2004-07-2026.pdf).
 
 ![WASI Observatory at night](/observatory/at-night.jpg)
